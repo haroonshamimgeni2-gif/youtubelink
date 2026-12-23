@@ -1,16 +1,7 @@
 ManifestFileVersion: 0
-CRC: 2458164923
+CRC: 1982003657
 AssetBundleManifest:
   AssetBundleInfos:
     Info_0:
-      Name: lvl2_3
-      Dependencies: {}
-    Info_1:
-      Name: lvl4_5
-      Dependencies: {}
-    Info_2:
-      Name: lvl6_7
-      Dependencies: {}
-    Info_3:
-      Name: lvl8_9
+      Name: classroom_setup
       Dependencies: {}
